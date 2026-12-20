@@ -1,0 +1,663 @@
+{
+    "timestamp": "20261220_052648",
+    "total_test_cases": 5,
+    "aggregate_metrics": {
+        "Answer Correctness": {
+            "average_score": 0.9333,
+            "passed": 3,
+            "failed": 0,
+            "evaluated": 3
+        },
+        "AnswerRelevancyMetric": {
+            "average_score": 0.8667,
+            "passed": 4,
+            "failed": 1,
+            "evaluated": 5
+        },
+        "Citation Relevancy": {
+            "average_score": 0.62,
+            "passed": 3,
+            "failed": 2,
+            "evaluated": 5
+        },
+        "ContextualRelevancyMetric": {
+            "average_score": null,
+            "passed": 0,
+            "failed": 0,
+            "evaluated": 0
+        },
+        "FaithfulnessMetric": {
+            "average_score": null,
+            "passed": 0,
+            "failed": 0,
+            "evaluated": 0
+        }
+    },
+    "results": [
+        {
+            "id": "history_001",
+            "category": "history",
+            "question": "What happened during the First Age of Middle-earth?",
+            "actual_answer": "## Answer\nDuring the First Age, Middle‑earth was dominated by the wars between the Elves (and their allies) and the dark lord Morgoth.  \n- The Elves, especially the Noldor, fought to recover the Silmarils and to defeat Morgoth’s forces, while Sauron served as Morgoth’s chief lieutenant, carrying out many of the military operations.  \n- Men, who had awakened in the east, joined the Elves in battle; the Edain fought alongside them against the armies of Angband.  \n- The Dwarves established settlements in the Blue Mountains and forged strong ties with the Elves of Beleriand.  \n- The conflict culminated in the War of Wrath, when the Host of the Valar struck at Morgoth, devastating the north‑west and causing much of Beleriand to sink beneath the sea, reshaping the geography of the world.\n\nThese events marked the end of the First Age, which is commonly said to conclude in FA 590 after the War of Wrath.\n\n## Direct Quotes\n1. **men.md – Humans of Middle‑earth > 4. Men in the First Age**  \n   *“The First Age was dominated by the wars against Morgoth. The Edain fought alongside the Elves against the armies of Angband.”*  \n\n2. **geography_of_middle_earth.md – Geography of Middle‑earth > 10. The First Age: Beleriand > The destruction of Beleriand**  \n   *“During the War of Wrath, the conflict between the Host of the Valar and Morgoth devastates the north‑west. Much of Beleriand is broken and sinks beneath the sea.”*  \n\n3. **ages_of_middle_earth.md – The Ages of Middle‑earth > 4. The First Age**  \n   *“The First Age is chiefly the age of the wars between the Elves and their allies and Morgoth, who rules from the fortress of Angband in the north of Middle‑earth.”*",
+            "expected_answer": "The First Age was marked by the awakening of the Elves, the arrival of the Edain, the wars against Morgoth, and the eventual War of Wrath that brought about Morgoth's defeat.",
+            "expected_sources": [
+                "ages_of_middle_earth.md"
+            ],
+            "citations": [
+                {
+                    "citation_id": "[1]",
+                    "chunk_id": "88c174d07ef78ced5902e3956a525a87e4d10de44090a39f98871a86c52aeb44",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 2. The Awakening of Men",
+                    "similarity": null,
+                    "rerank_score": 7.214208602905273
+                },
+                {
+                    "citation_id": "[2]",
+                    "chunk_id": "50f10016a9612b0e836826565e345637d625847d66a17b991f13e9d4ae8483cf",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 15. The Easterlings > Easterlings in the First Age",
+                    "similarity": 0.5383850932121277,
+                    "rerank_score": 7.2057881355285645
+                },
+                {
+                    "citation_id": "[3]",
+                    "chunk_id": "7fedfc7a773a92da636c90e0a5e1c25c37b4d415b5ef83cda168604f7df60f3e",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 4. Men in the First Age",
+                    "similarity": 0.5763995051383972,
+                    "rerank_score": 6.635014057159424
+                },
+                {
+                    "citation_id": "[4]",
+                    "chunk_id": "4fdead8665c454efc00e657d2bcb79b4f146e248e322d0f0b16eea0635f7101f",
+                    "source": "geography_of_middle_earth.md",
+                    "heading": "Geography of Middle-earth > 10. The First Age: Beleriand > The destruction of Beleriand",
+                    "similarity": 0.6017273664474487,
+                    "rerank_score": 6.373382568359375
+                },
+                {
+                    "citation_id": "[5]",
+                    "chunk_id": "9ca544b54c818581674109fb491eafee38d74e693954783347cdad0e043669d4",
+                    "source": "dwarves.md",
+                    "heading": "Dwarves of Middle-earth > 11. The Dwarves in the First Age",
+                    "similarity": 0.5975996255874634,
+                    "rerank_score": 6.068813800811768
+                },
+                {
+                    "citation_id": "[6]",
+                    "chunk_id": "32cabc3eccc665cf992301902edc28eeb484db97bebf53165b771f9349c300d8",
+                    "source": "elves.md",
+                    "heading": "Elves of Middle-earth > 9. The First Age and the Wars Against Morgoth",
+                    "similarity": 0.5666921138763428,
+                    "rerank_score": 5.960058212280273
+                },
+                {
+                    "citation_id": "[7]",
+                    "chunk_id": "962452cbf41063d473da3d48d51329aae891558ecb8e43111cdff77e8b33fe99",
+                    "source": "ages_of_middle_earth.md",
+                    "heading": "The Ages of Middle-earth > 4. The First Age > The end of Beleriand",
+                    "similarity": 0.6223042607307434,
+                    "rerank_score": 5.861248970031738
+                },
+                {
+                    "citation_id": "[8]",
+                    "chunk_id": "1bc8e65bc12184f9af8b7124a8d9e67a5552da86d35fd94cf0337d4eb15bb1df",
+                    "source": "ages_of_middle_earth.md",
+                    "heading": "The Ages of Middle-earth > 3. The Years of the Trees > Why this period matters",
+                    "similarity": 0.6015434265136719,
+                    "rerank_score": 5.823732852935791
+                },
+                {
+                    "citation_id": "[9]",
+                    "chunk_id": "624df79a4dc1f6c7792a8cb8770652fcb64e3a60518a6e345b4640cd1724ba74",
+                    "source": "ages_of_middle_earth.md",
+                    "heading": "The Ages of Middle-earth > 4. The First Age",
+                    "similarity": 0.6188192963600159,
+                    "rerank_score": 5.7993364334106445
+                },
+                {
+                    "citation_id": "[10]",
+                    "chunk_id": "0791d76490bb29b554b114225525822c9c1c6ca374c63ce27690e6b02b71bfe0",
+                    "source": "sauron.md",
+                    "heading": "Sauron — The Dark Lord > 3. Sauron During the First Age",
+                    "similarity": null,
+                    "rerank_score": 5.176596641540527
+                }
+            ],
+            "latency": 2.1187,
+            "metrics": {
+                "AnswerRelevancyMetric": {
+                    "score": 1.0,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The score is 1.00 because the answer fully addresses the question about the First Age of Middle-earth with no irrelevant statements."
+                },
+                "FaithfulnessMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6517, Requested 3771. Please try again in 17.16s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "ContextualRelevancyMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6260, Requested 1778. Please try again in 285ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Answer Correctness": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6606, Requested 2118. Please try again in 5.43s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Citation Relevancy": {
+                    "score": 0.7,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The response correctly references all documents listed in the Retrieval Context and each cited source contains evidence that supports the associated claims. However, the bullet‑point claims in the answer are not explicitly linked to their citations, which means some claims lack clear inline citation evidence. The Direct Quotes section provides supporting excerpts, but the lack of direct citation markers for each claim slightly reduces alignment with the evaluation steps."
+                }
+            }
+        },
+        {
+            "id": "character_001",
+            "category": "characters",
+            "question": "Who was Gandalf?",
+            "actual_answer": "## Answer  \nGandalf was a Maia spirit sent to Middle‑earth by the Valar as one of the Istari (the Wizards).  Originally called Olórin, he lived in Valinor and was closely associated with the Vala Manwë and the Vala Nienna, learning the virtues of pity, patience and compassion.  As a wizard he appeared first as Gandalf the Grey, travelling across Middle‑earth, advising and encouraging the free peoples, especially the Hobbits, without seeking power or a kingdom.  After the destruction of Sauron he was sent back by Eru Ilúvatar, returning as Gandalf the White with greater authority and a fuller understanding of his mission.  Throughout his life he remained a Maia, drawing his power from his nature rather than from any magical object such as his staff.\n\n## Direct Quotes  \n1. “Gandalf is one of the most important characters in J. R. R. Tolkien's legendarium. He is a central figure in both *The Hobbit* and *The Lord of the Rings*.” – *gendalf.md*, Section 1. Introduction.  \n2. “Gandalf was originally known as Olórin. He was a Maia associated with Manwë and Nienna.” – *mythology.md*, Section 9. The Istari – Wizards Sent to Middle‑earth > Gandalf – Olórin.  \n3. “Gandalf does not remain dead. He is sent back to Middle‑earth by a higher authority, understood within Tolkien's mythology as the intervention of Eru Ilúvatar. He returns with a new identity: **Gandalf the White**.” – *gendalf.md*, Section 15. Gandalf the White.",
+            "expected_answer": "Gandalf was a Maia sent to Middle-earth as one of the Istari to oppose Sauron and guide the Free Peoples.",
+            "expected_sources": [
+                "gandalf.md"
+            ],
+            "citations": [
+                {
+                    "citation_id": "[1]",
+                    "chunk_id": "368dc92019cafc625a7281bc9e0fb26ab6aa3f45f1151eec4bdf665a54589851",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 1. Introduction",
+                    "similarity": 0.7282498478889465,
+                    "rerank_score": 7.782221794128418
+                },
+                {
+                    "citation_id": "[2]",
+                    "chunk_id": "4dd1318d42c7a023ea1c771c854c5240a1729220cb45bddaab0b55019a8316ac",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 33. Gandalf in Tolkien's Larger Mythology",
+                    "similarity": 0.7763118743896484,
+                    "rerank_score": 5.688899040222168
+                },
+                {
+                    "citation_id": "[3]",
+                    "chunk_id": "4c428798d76b7e8fd7f7d53e6ae34b4bef04aaa25a78e1bf9f322c9ec0729c29",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 9. The Istari — Wizards Sent to Middle-earth > Gandalf — Olórin",
+                    "similarity": 0.6626578569412231,
+                    "rerank_score": 5.538446426391602
+                },
+                {
+                    "citation_id": "[4]",
+                    "chunk_id": "49a457811f9d7d75e8b7994e4fa0e736f5f515c7032975d853df5672648b3d13",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 19. The Battle of the Pelennor Fields",
+                    "similarity": 0.6301336884498596,
+                    "rerank_score": 5.292137145996094
+                },
+                {
+                    "citation_id": "[5]",
+                    "chunk_id": "8d0e08e03146c0c12abef2dc27ec46f8eb923e03ba7a2352982e270cf1f2c204",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 5. Gandalf the Grey",
+                    "similarity": 0.6445354223251343,
+                    "rerank_score": 5.284716606140137
+                },
+                {
+                    "citation_id": "[6]",
+                    "chunk_id": "cccb01a0cb98b224bdffb4afbf6be16099371f1f6e0a3c5dfe78fe6a558ed139",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 2. Gandalf's Origin: Olórin in Valinor",
+                    "similarity": 0.6496384739875793,
+                    "rerank_score": 5.262286186218262
+                },
+                {
+                    "citation_id": "[7]",
+                    "chunk_id": "fc7032551cc74bb54988fb4b800aedf9d2f42be2b0bfc4c1dc5bfe295d242ef7",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 2. Gandalf's Origin: Olórin in Valinor",
+                    "similarity": 0.5962427258491516,
+                    "rerank_score": 4.96286153793335
+                },
+                {
+                    "citation_id": "[8]",
+                    "chunk_id": "cab627e40ab7bc57e9b65897c7214895522824fe9e0ee0cf3873464549883486",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 22. Gandalf After the War of the Ring",
+                    "similarity": 0.620212733745575,
+                    "rerank_score": 4.962530612945557
+                },
+                {
+                    "citation_id": "[9]",
+                    "chunk_id": "c5b11e7c19cc7f0b7b9921339f0fb14ecc04dabb5e6124e0d4aea7e431dde5c6",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 15. Gandalf the White",
+                    "similarity": 0.634612500667572,
+                    "rerank_score": 4.9343390464782715
+                },
+                {
+                    "citation_id": "[10]",
+                    "chunk_id": "7a4f041f2c597d2622e242e35dee04961d1b976814234c4ec9bcc3bad24ae800",
+                    "source": "gendalf.md",
+                    "heading": "Gandalf: The Grey Pilgrim and the White Wizard > 24. Gandalf's Weapons and Equipment > Gandalf's Staff",
+                    "similarity": 0.6244823932647705,
+                    "rerank_score": 4.796450614929199
+                }
+            ],
+            "latency": 1.7243,
+            "metrics": {
+                "AnswerRelevancyMetric": {
+                    "score": 0.9166666666666666,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The score is 0.92 because the answer largely addresses the question by discussing Gandalf, but it only mentions his death status and fails to explicitly state his identity as a wizard from Middle-earth, which limits the relevance."
+                },
+                "FaithfulnessMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Evaluation LLM outputted an invalid JSON. Please use a better evaluation model."
+                },
+                "ContextualRelevancyMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7824, Requested 2528. Please try again in 17.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Answer Correctness": {
+                    "score": 0.8,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The answer correctly states that Gandalf is a Maia, was sent to Middle‑earth as one of the Istari, and that he guided the Free Peoples. It omits the explicit purpose of opposing Sauron, which is a key expected claim. No fabricated statements are present, so the omission is the only penalty."
+                },
+                "Citation Relevancy": {
+                    "score": 0.2,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "The response includes citations that reference documents present in the Retrieval Context, satisfying step 1. However, the answer’s claims are not individually cited; only a few direct quotes are linked, leaving most statements unsupported by explicit citations. This violates steps 3 and 4, which require every claim to have a citation and no citation to be unrelated. Consequently, the overall alignment with the evaluation steps is low."
+                }
+            }
+        },
+        {
+            "id": "geography_001",
+            "category": "geography",
+            "question": "Where was Númenor located?",
+            "actual_answer": "## Answer\nNúmenor was an island kingdom situated in the Great Sea, to the west of Middle‑earth.\n\n## Direct Quotes\n- “Númenor was an island kingdom granted to the Edain after the defeat of Morgoth.” (kingdoms.md, PART II — THE SECOND AGE > 8. Númenor)  \n- “**Númenor**, also called **Andor** and **Westernesse**, is an island in the Great Sea, west of Middle‑earth.” (geography_of_middle_earth.md, Geography of Middle‑earth > 12. Númenor: The island kingdom)",
+            "expected_answer": "Númenor was an island kingdom in the Great Sea, west of Middle-earth.",
+            "expected_sources": [
+                "geography_of_middle_earth.md"
+            ],
+            "citations": [
+                {
+                    "citation_id": "[1]",
+                    "chunk_id": "da2363b0ebe05164c552bdf3b86ae15352a7fd9c80bcbd739502ccdd0a82c5e0",
+                    "source": "kingdoms.md",
+                    "heading": "PART II — THE SECOND AGE > 8. Númenor",
+                    "similarity": 0.739307701587677,
+                    "rerank_score": 8.134241104125977
+                },
+                {
+                    "citation_id": "[2]",
+                    "chunk_id": "bf1f409533c599fbc6aae2751cc8ad32488048ee8ae671adcca660d20f6b15e2",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 7. Númenor: The Greatest Kingdom of Men",
+                    "similarity": 0.6465634703636169,
+                    "rerank_score": 6.959887504577637
+                },
+                {
+                    "citation_id": "[3]",
+                    "chunk_id": "85892bac699405e4605aceb67a1aea55f4d9e1bc922e07cb3ac0f42c0b776fe5",
+                    "source": "geography_of_middle_earth.md",
+                    "heading": "Geography of Middle-earth > 12. Númenor: The island kingdom",
+                    "similarity": 0.6648222804069519,
+                    "rerank_score": 6.702816009521484
+                },
+                {
+                    "citation_id": "[4]",
+                    "chunk_id": "e18ef62255d989f7c221e3978917907748ec1618e6b367445ad9967eb7bec949",
+                    "source": "kingdoms.md",
+                    "heading": "PART II — THE SECOND AGE > 8. Númenor > Major Cities",
+                    "similarity": 0.6812270879745483,
+                    "rerank_score": 3.2076594829559326
+                },
+                {
+                    "citation_id": "[5]",
+                    "chunk_id": "17be1ec634c7708803f37e82605d85b2781be40fb8f1786d2140ddc954c0c917",
+                    "source": "geography_of_middle_earth.md",
+                    "heading": "Geography of Middle-earth > 12. Númenor: The island kingdom",
+                    "similarity": 0.5488025546073914,
+                    "rerank_score": 2.84981632232666
+                },
+                {
+                    "citation_id": "[6]",
+                    "chunk_id": "9dbee6740352d7fc64e398e0ab50a21da049b80b3450c2544f7e7158239bbccb",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 7. Númenor: The Greatest Kingdom of Men > The Rise of Númenor",
+                    "similarity": 0.6127089858055115,
+                    "rerank_score": 2.4594223499298096
+                },
+                {
+                    "citation_id": "[7]",
+                    "chunk_id": "3f087bfe5a171be4f91bc80016895fa90fe21f82d4c62f96157da199bffb4fd7",
+                    "source": "sauron.md",
+                    "heading": "Sauron — The Dark Lord > 6. Sauron and the Kingdom of Númenor",
+                    "similarity": 0.5569260716438293,
+                    "rerank_score": 2.1447625160217285
+                },
+                {
+                    "citation_id": "[8]",
+                    "chunk_id": "a3aa880839bc6b4ba4f6fe0be06f0ff19397bb967ccef5ae97b00ebed867b903",
+                    "source": "men.md",
+                    "heading": "Humans of Middle-earth > 10. The Kingdom of Gondor",
+                    "similarity": 0.4558507204055786,
+                    "rerank_score": 2.0953147411346436
+                },
+                {
+                    "citation_id": "[9]",
+                    "chunk_id": "cb12d4b72e457058297e0007a71a6f82796eda5a19c7c34b43547b8009000713",
+                    "source": "geography_of_middle_earth.md",
+                    "heading": "Geography of Middle-earth > 1. Understanding the world > Arda, Aman, and Middle-earth",
+                    "similarity": 0.5227405428886414,
+                    "rerank_score": 1.276047945022583
+                },
+                {
+                    "citation_id": "[10]",
+                    "chunk_id": "ec253766b99e92e14cf56d6bca51b2d8e5356c252d48d424fd9f3dde3a0158ba",
+                    "source": "geography_of_middle_earth.md",
+                    "heading": "Geography of Middle-earth > 7. Gondor: The southern kingdom of Men",
+                    "similarity": 0.5146937966346741,
+                    "rerank_score": 0.33698776364326477
+                }
+            ],
+            "latency": 0.8782,
+            "metrics": {
+                "AnswerRelevancyMetric": {
+                    "score": 0.6666666666666666,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "The score is 0.67 because the answer partially addresses the question but fails to mention Númenor's location, which is a key detail. This omission prevents a higher score, though the response still provides some relevant context."
+                },
+                "FaithfulnessMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6820, Requested 3648. Please try again in 18.509999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "ContextualRelevancyMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6883, Requested 2411. Please try again in 9.705s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Answer Correctness": {
+                    "score": 1.0,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The actual output correctly states that Númenor was an island kingdom in the Great Sea, west of Middle‑earth, matching the expected claim. No factual errors, fabrications, or omissions are present."
+                },
+                "Citation Relevancy": {
+                    "score": 0.8,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The answer correctly cites documents that are present in the Retrieval Context and the cited passages directly support the claim that Númenor was an island kingdom in the Great Sea west of Middle‑earth. All claims are backed by at least one relevant citation. However, the citation list includes several entries ([2], [4], [5], [6], [7], [8], [9], [10]) that are not referenced in the answer, which violates the rule that no citation should refer to a document unrelated to the claim."
+                }
+            }
+        },
+        {
+            "id": "rings_001",
+            "category": "rings",
+            "question": "What was the One Ring created for?",
+            "actual_answer": "## Answer\nThe One Ring was forged by Sauron specifically to dominate and control the other Rings of Power and their bearers, thereby extending his own power and will over Middle‑earth.\n\n## Direct Quotes\n1. **creation_of_rings.md – The Creation of the Rings of Power > 9. The One Ring**  \n   *“Its purpose was to dominate the bearers of the other Rings and bring them under his control.”*\n\n2. **sauron.md – Sauron — The Dark Lord > 4. Sauron During the Second Age > The One Ring**  \n   *“Sauron created the One Ring to dominate the other Rings of Power and control their bearers.”*\n\n3. **creation_of_rings.md – The Creation of the Rings of Power > 1. Introduction**  \n   *“The One Ring was designed to control the other Rings and dominate their bearers.”*",
+            "expected_answer": "Sauron created the One Ring to dominate the other Rings of Power and control their bearers.",
+            "expected_sources": [
+                "creation_of_the_rings.md"
+            ],
+            "citations": [
+                {
+                    "citation_id": "[1]",
+                    "chunk_id": "81dddba74b35c13b9597281d998057b2a86e3b34be086493d455aae465d6a86a",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring",
+                    "similarity": 0.6307145953178406,
+                    "rerank_score": 7.883912563323975
+                },
+                {
+                    "citation_id": "[2]",
+                    "chunk_id": "f011f00db4a755f159e12d5acbe6977343235e9b50a4f07fcd04aabf7227c144",
+                    "source": "sauron.md",
+                    "heading": "Sauron — The Dark Lord > 4. Sauron During the Second Age > The One Ring",
+                    "similarity": 0.6417461633682251,
+                    "rerank_score": 7.74395751953125
+                },
+                {
+                    "citation_id": "[3]",
+                    "chunk_id": "afb1b76bafc80ef6d9a5dcfdf9f8f523ec67f12954ee24b73a8dd47fb9e85a92",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring > Creation of the One Ring",
+                    "similarity": 0.6010664105415344,
+                    "rerank_score": 7.177990436553955
+                },
+                {
+                    "citation_id": "[4]",
+                    "chunk_id": "31606acdb7fcca629fed5ba8e769da6347cacecfd16b5fe08aac4a5304896077",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 10. The Relationship Between the Rings",
+                    "similarity": 0.6002784967422485,
+                    "rerank_score": 6.634031295776367
+                },
+                {
+                    "citation_id": "[5]",
+                    "chunk_id": "194e2a265d5f67cddac0d18f138a8e54417255822912632b7611139ace7b4959",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 17. Common Misconceptions > Misconception 4: The One Ring simply made its bearer invisible.",
+                    "similarity": 0.6003149151802063,
+                    "rerank_score": 6.584702014923096
+                },
+                {
+                    "citation_id": "[6]",
+                    "chunk_id": "d283fc82ba2961694440a903b8f1d742fbb3d9653535b79d25dffa3a828dea81",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 1. Introduction",
+                    "similarity": 0.6696307063102722,
+                    "rerank_score": 6.473264217376709
+                },
+                {
+                    "citation_id": "[7]",
+                    "chunk_id": "2f7cc8be2aa3938e4311572decc3a5fe482dc511a1517f770eb7b8cd2d0df10b",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring > The Inscription",
+                    "similarity": 0.5641810894012451,
+                    "rerank_score": 6.356093883514404
+                },
+                {
+                    "citation_id": "[8]",
+                    "chunk_id": "ee78ddd7ec8df92fdd707ba61823587bc0c9e68bd82b5075e6641c1152ac43c1",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring > Powers of the One Ring",
+                    "similarity": 0.6018930077552795,
+                    "rerank_score": 6.259023666381836
+                },
+                {
+                    "citation_id": "[9]",
+                    "chunk_id": "b98524624cb78bd708eb736918bdb42b2b6f1fd9721b86ba7064978429ce760f",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring > The Ring's Weakness",
+                    "similarity": 0.5545259714126587,
+                    "rerank_score": 6.181331157684326
+                },
+                {
+                    "citation_id": "[10]",
+                    "chunk_id": "e6017bdebd084a115c974c503c1d3d50d3c6978ee8bb05fc52cb98b8c8492594",
+                    "source": "creation_of_rings.md",
+                    "heading": "The Creation of the Rings of Power > 9. The One Ring > Physical Appearance",
+                    "similarity": 0.6011819243431091,
+                    "rerank_score": 6.162834644317627
+                }
+            ],
+            "latency": 12.3105,
+            "metrics": {
+                "AnswerRelevancyMetric": {
+                    "score": 0.75,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The score is 0.75 because the answer only identifies who forged the One Ring, omitting its purpose, which is the main question."
+                },
+                "FaithfulnessMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5680, Requested 2342. Please try again in 164.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "ContextualRelevancyMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6054, Requested 2658. Please try again in 5.34s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Answer Correctness": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6565, Requested 3602. Please try again in 16.252499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Citation Relevancy": {
+                    "score": 1.0,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "All citations reference documents present in the Retrieval Context, each citation directly supports the claim about the One Ring’s purpose, every claim in the answer is cited, and no extraneous or missing citations exist. The response fully satisfies all evaluation steps."
+                }
+            }
+        },
+        {
+            "id": "mythology_001",
+            "category": "mythology",
+            "question": "Who was Eru Ilúvatar?",
+            "actual_answer": "## Answer  \nEru Ilúvatar is the supreme creator in J. R. R. Tolkien’s legendarium.  He existed before all other beings and, by his thought, created the Ainur—spiritual spirits who later became the Valar and Maiar.  Eru introduced the Music of the Ainur, which revealed a vision of the universe, and ultimately brought the physical world (Eä, of which Arda is a part) into being with the command **“Eä! Let these things Be!”**.  His power is unique and unparalleled; he can create the Ainur, give true life, alter the fate of the world, and intervene in extraordinary circumstances—acts that no other Ainur can perform.\n\n## Direct Quotes  \n1. **“Eru Ilúvatar is the supreme creator of Tolkien's universe.”** – *mythology.md*, Section: The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator  \n2. **“Eru created the Ainur and introduced the Music of the Ainur.”** – *mythology.md*, Section: The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator > Eru's Role in Creation  \n3. **“Eru possesses authority that none of the Ainur can equal.”** – *mythology.md*, Section: The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator > Eru's Unique Power",
+            "expected_answer": "Eru Ilúvatar was the supreme creator of the universe in Tolkien's legendarium.",
+            "expected_sources": [
+                "mythology.md"
+            ],
+            "citations": [
+                {
+                    "citation_id": "[1]",
+                    "chunk_id": "f9aa04e0b531686c6bd771b6b108956d167bcb7722689fb557cf8c7f1f684781",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator",
+                    "similarity": 0.5760709643363953,
+                    "rerank_score": 8.3273344039917
+                },
+                {
+                    "citation_id": "[2]",
+                    "chunk_id": "e63ab501acf38da4d0ad1e3d4aa9b0b2e5c6f3458492a30a46efd3642b98430b",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator > Eru's Role in Creation",
+                    "similarity": 0.4903472661972046,
+                    "rerank_score": 5.572896480560303
+                },
+                {
+                    "citation_id": "[3]",
+                    "chunk_id": "02d50b692de7995a036858af5305b58d08d47993c82c59036342cd8f353e5aef",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 2. Eru Ilúvatar — The Supreme Creator > Eru's Unique Power",
+                    "similarity": 0.6434059739112854,
+                    "rerank_score": 4.9982500076293945
+                },
+                {
+                    "citation_id": "[4]",
+                    "chunk_id": "36e06e988fef6656a149c52c7f360726774b5f390996bb64ca1b456a43d527e3",
+                    "source": "morgoth.md",
+                    "heading": "2. Origins: Melkor Among the Ainur",
+                    "similarity": 0.4549771547317505,
+                    "rerank_score": 4.880126953125
+                },
+                {
+                    "citation_id": "[5]",
+                    "chunk_id": "64117b5d1e8ced96efa440ab8a685b7bf119ea61a93d040ef58046a01cee4e24",
+                    "source": "ages_of_middle_earth.md",
+                    "heading": "The Ages of Middle-earth > 1. Before the Ages: The creation of Arda > Key ideas",
+                    "similarity": 0.5657258629798889,
+                    "rerank_score": 4.545489311218262
+                },
+                {
+                    "citation_id": "[6]",
+                    "chunk_id": "27ba6dbd12a531b02e22c97367461b994d47d9bc6916e40941408c5ac7858ba5",
+                    "source": "dwarves.md",
+                    "heading": "Dwarves of Middle-earth > 2. The Creation of the Dwarves > The Intervention of Eru Ilúvatar",
+                    "similarity": 0.41846227645874023,
+                    "rerank_score": 4.315680503845215
+                },
+                {
+                    "citation_id": "[7]",
+                    "chunk_id": "fc651ae078564b46939f18288d93a4f385d82bdd0c7401c8c6cdf0a27366c29f",
+                    "source": "morgoth.md",
+                    "heading": "1. Who Was Morgoth?",
+                    "similarity": 0.41239893436431885,
+                    "rerank_score": 4.182137489318848
+                },
+                {
+                    "citation_id": "[8]",
+                    "chunk_id": "1acc9e8470c02168727c43cbf14b660fb9d5a232967ce409e1e27fbf14bc4234",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 18. Important Facts to Remember",
+                    "similarity": 0.40332937240600586,
+                    "rerank_score": 4.172671318054199
+                },
+                {
+                    "citation_id": "[9]",
+                    "chunk_id": "54973b4d6e669d4379f8a06eb2001f255645e4005b1cab61ab8029365f7a3f42",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 3. The Ainur",
+                    "similarity": 0.49206966161727905,
+                    "rerank_score": 3.6159744262695312
+                },
+                {
+                    "citation_id": "[10]",
+                    "chunk_id": "510088d1e4c82e4a1bc066fb75ccb4a3101444d7345fe8ca239bd37f6930abb6",
+                    "source": "mythology.md",
+                    "heading": "The Valar and Maiar — The Powers of Arda > 15. The Valar's Relationship with Elves and Men > Dwarves",
+                    "similarity": 0.42729097604751587,
+                    "rerank_score": 3.5680460929870605
+                }
+            ],
+            "latency": 19.1712,
+            "metrics": {
+                "AnswerRelevancyMetric": {
+                    "score": 1.0,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The score is 1.00 because the answer directly and completely addresses the question about Eru Ilúvatar, with no irrelevant statements."
+                },
+                "FaithfulnessMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7062, Requested 3751. Please try again in 21.0975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "ContextualRelevancyMetric": {
+                    "score": null,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jkb199b7eyya4hppqqmrgjeb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7977, Requested 2603. Please try again in 19.35s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+                },
+                "Answer Correctness": {
+                    "score": 1.0,
+                    "threshold": 0.7,
+                    "success": true,
+                    "reason": "The actual output includes the exact factual claim from the expected output—Eru Ilúvatar is the supreme creator of Tolkien’s universe—and adds only accurate, corroborated details. No discrepancies or omissions are present, so the response fully satisfies the evaluation criteria."
+                },
+                "Citation Relevancy": {
+                    "score": 0.4,
+                    "threshold": 0.7,
+                    "success": false,
+                    "reason": "The response correctly cites the relevant sections of the retrieval context for the direct quotes, and those citations point to documents that contain the supporting evidence. However, the main body of the answer makes several claims (e.g., Eru’s creation of the Ainur, the Music of the Ainur, and his unique authority) without any citations, violating the requirement that every claim be backed by a citation. This omission causes the answer to fail steps 3 and 4 of the evaluation."
+                }
+            }
+        }
+    ]
+}

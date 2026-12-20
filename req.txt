@@ -1,0 +1,17 @@
+sentence-transformers
+chromadb
+tiktoken
+python-dotenv
+numpy
+pytest
+
+# Authentication and sessions
+Flask
+Flask-Login
+Flask-WTF
+Flask-Session
+
+# Security and validation
+Flask-Limiter
+email-validator
+pydantic
